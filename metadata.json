@@ -1,0 +1,6 @@
+{
+  "name": "Viraj Narasinghe — AI Cinema Portfolio",
+  "description": "An animated AI filmmaking and generative video portfolio streaming live showreels directly from Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
